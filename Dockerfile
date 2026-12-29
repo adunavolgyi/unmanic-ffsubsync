@@ -8,6 +8,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     build-essential \
     python3-dev \
     ffmpeg \
+    jq \
+    curl \
     && rm -rf /var/lib/apt/lists/*
 
 RUN python3 -m venv /opt/ffsubsync-venv \
